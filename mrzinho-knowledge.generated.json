@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T12:20:51Z",
+  "updatedAt": "2026-11-29T12:34:24Z",
   "sources": [
     {
       "id": "javascript-mdn",
@@ -17,8 +17,8 @@
       "resolvedUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
       "status": "ok",
       "title": "JavaScript | MDN",
-      "contentHash": "70c137bdc6bae8c4",
-      "checkedAt": "2026-11-28T12:20:51Z"
+      "contentHash": "fd8e5bdd0f3d1a1a",
+      "checkedAt": "2026-11-29T12:34:24Z"
     },
     {
       "id": "python-docs",
@@ -35,8 +35,8 @@
       "resolvedUrl": "https://docs.python.org/3/tutorial/",
       "status": "ok",
       "title": "The Python Tutorial &#8212; Python 3.15.2 documentation",
-      "contentHash": "ac39f9e2cc87f094",
-      "checkedAt": "2026-11-28T12:20:51Z"
+      "contentHash": "80572dda02c1040e",
+      "checkedAt": "2026-11-29T12:34:24Z"
     },
     {
       "id": "cpp-isocpp",
@@ -50,7 +50,7 @@
         "boas práticas"
       ],
       "status": "unavailable",
-      "checkedAt": "2026-11-28T12:20:51Z"
+      "checkedAt": "2026-11-29T12:34:24Z"
     },
     {
       "id": "web-standards-mdn",
@@ -66,8 +66,8 @@
       "resolvedUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
       "status": "ok",
       "title": "Learn web development | MDN",
-      "contentHash": "d06d3e2367ec2ff9",
-      "checkedAt": "2026-11-28T12:20:51Z"
+      "contentHash": "6ce2ee0385e2d8f9",
+      "checkedAt": "2026-11-29T12:34:24Z"
     }
   ],
   "failures": [
