@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T11:50:06Z",
+  "updatedAt": "2027-01-02T10:48:59Z",
   "sources": [
     {
       "id": "javascript-mdn",
@@ -18,7 +18,7 @@
       "status": "ok",
       "title": "JavaScript | MDN",
       "contentHash": "e08095056802a778",
-      "checkedAt": "2027-01-01T11:50:06Z"
+      "checkedAt": "2027-01-02T10:48:59Z"
     },
     {
       "id": "python-docs",
@@ -35,8 +35,8 @@
       "resolvedUrl": "https://docs.python.org/3/tutorial/",
       "status": "ok",
       "title": "The Python Tutorial &#8212; Python 3.15.3 documentation",
-      "contentHash": "f4477bb59bb29459",
-      "checkedAt": "2027-01-01T11:50:06Z"
+      "contentHash": "bbde337510020731",
+      "checkedAt": "2027-01-02T10:48:59Z"
     },
     {
       "id": "cpp-isocpp",
@@ -50,7 +50,7 @@
         "boas práticas"
       ],
       "status": "unavailable",
-      "checkedAt": "2027-01-01T11:50:06Z"
+      "checkedAt": "2027-01-02T10:48:59Z"
     },
     {
       "id": "web-standards-mdn",
@@ -67,7 +67,7 @@
       "status": "ok",
       "title": "Learn web development | MDN",
       "contentHash": "65f79952ab3d49cf",
-      "checkedAt": "2027-01-01T11:50:06Z"
+      "checkedAt": "2027-01-02T10:48:59Z"
     }
   ],
   "failures": [
